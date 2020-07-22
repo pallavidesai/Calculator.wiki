@@ -1,0 +1,25 @@
+## About the Calculator 
+
+* It is web app which logs calculations as they happen and shares those calculations with everyone connected to the website
+* Results will remain between sessions
+* Only the the last 10 calculations are shown descending from most recent to oldest
+
+## Areas of improvements 
+
+* App is currently deployed in Heroku, which is single instance. It is not scalable and highly available. I would run at-least 2 instance for high availability.
+* I would enhance look and feel of the calculator UI 
+* To make app more maintainable, modularized and for better performance, I would go for front end frameworks like Angular
+* I would do registration, authentication and authorization of user  
+* Currently calculator supports basic arithmetic calculations, I would implement scientific calculator 
+ 
+## Technologies used
+
+* Node.JS
+* HTML
+* CSS
+* Javascript
+* JQuery
+
+## About the application 
+
+
