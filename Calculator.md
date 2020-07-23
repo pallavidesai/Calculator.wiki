@@ -18,23 +18,29 @@
  
 ## Technologies used
 
-* Node.JS
+* Node.js
 * HTML
 * CSS
-* Javascript
-* JQuery
+* JavaScript
+* jQuery
 * Deployed on Heroku
 
-## Manual to use the application 
+## Manual to use the web application 
 
 1. Web app asks you to enter your name. User enters name and hits enter
 ![](https://github.com/pallavidesai/Calculator/blob/master/documents/FirstPage.PNG)
-2. Web app welcomes you to the app and displays calculator. 
+2. Web app welcomes user to the app and displays calculator. 
 3. Last 10 recent calculations are displayed, if any available 
 ![](https://github.com/pallavidesai/Calculator/blob/master/documents/BearSecondUser.PNG)
 4. Results will remain between sessions
 ![](https://github.com/pallavidesai/Calculator/blob/master/documents/TomThirdUser.PNG)
 5. Simply close the window to exit
+
+## References 
+
+1. [https://www.geeksforgeeks.org/html-calculator/](https://www.geeksforgeeks.org/html-calculator/)
+2. [https://devcenter.heroku.com/articles/deploying-nodejs](https://devcenter.heroku.com/articles/deploying-nodejs)
+3. [https://www.pubnub.com/blog/nodejs-websocket-programming-examples/](https://www.pubnub.com/blog/nodejs-websocket-programming-examples/)
 
 
 
