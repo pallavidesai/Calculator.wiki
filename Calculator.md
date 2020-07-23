@@ -1,4 +1,4 @@
-# Shared Log Calculator 
+#Calculator 
 
 [Click here to go the app](https://friendly-calculator.herokuapp.com/)
 
