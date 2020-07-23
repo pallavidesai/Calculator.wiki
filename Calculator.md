@@ -1,3 +1,7 @@
+# Shared Log Calculator 
+
+[Click here to go the app](https://friendly-calculator.herokuapp.com/)
+
 ## About the Calculator 
 
 * It is web app which logs calculations as they happen and shares those calculations with everyone connected to the website
@@ -19,6 +23,7 @@
 * CSS
 * Javascript
 * JQuery
+* Deployed on Heroku
 
 ## Manual to use the application 
 
