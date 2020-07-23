@@ -8,9 +8,19 @@
 * Results will remain between sessions
 * Only the the last 10 calculations are shown descending from most recent to oldest
 
+## Limitations 
+
+* I have deployed my app in Heroku(Free Trial)
+* In the Heroku free apps the dynos seem to keep idling, so loading will be pretty slow for the first time
+* Also, due to this idling, my old chat history will be lost
+* But once you start using, chats stay between the sessions 
+* I can fix this problem by installing the free New Relic add-on. It has an availability monitor feature that will ping your site twice per minute, thus preventing the dyno from idling.
+* But it is not free, I will have to pay for it. 
+
 ## Areas of improvements 
 
-* App is currently deployed in Heroku, which is single instance. It is not scalable and highly available. I would run at-least 2 instance for high availability.
+* App is currently deployed in Heroku, which is single instance. It is not scalable and highly available. I would run at-least 2 instance for high availability
+* I would save chat history in database, it is all in my memory now.
 * I would enhance look and feel of the calculator UI 
 * To make app more maintainable, modularized and for better performance, I would go for front end frameworks like Angular
 * I would do registration, authentication and authorization of user  
