@@ -20,6 +20,16 @@
 * Javascript
 * JQuery
 
-## About the application 
+## Manual to use the application 
+
+1. Web app asks you to enter your name. User enters name and hits enter
+![](https://github.com/pallavidesai/Calculator/blob/master/documents/FirstPage.PNG)
+2. Web app welcomes you to the app and displays calculator. 
+3. Last 10 recent calculations are displayed, if any available 
+![](https://github.com/pallavidesai/Calculator/blob/master/documents/BearSecondUser.PNG)
+4. Results will remain between sessions
+![](https://github.com/pallavidesai/Calculator/blob/master/documents/TomThirdUser.PNG)
+5. Simply close the window to exit
+
 
 
